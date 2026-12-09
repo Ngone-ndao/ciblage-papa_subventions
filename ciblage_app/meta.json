@@ -1,0 +1,25 @@
+{
+    "nom_modele": "Régression logistique binaire",
+    "seuil_classification": 0.5,
+    "seuil_30_pourcent": 0.6621461465691418,
+    "nombre_exploitations": 4530,
+    "nombre_variables": 69,
+    "metriques_evaluation": {
+        "accuracy": 0.7373068432671082,
+        "precision": 0.735981308411215,
+        "recall": 0.7159090909090909,
+        "f1_score": 0.7258064516129032,
+        "auc_roc": 0.8032920405774484,
+        "seuil": 0.5,
+        "matrice_confusion": [
+            [
+                353,
+                113
+            ],
+            [
+                125,
+                315
+            ]
+        ]
+    }
+}

@@ -1,0 +1,12 @@
+[theme]
+primaryColor = "#2E7D32"              # vert forêt
+backgroundColor = "#FAFAF5"           # blanc cassé (papier)
+secondaryBackgroundColor = "#F1F8E9"  # vert très pâle
+textColor = "#1B2E1B"                 # vert très foncé
+font = "sans serif"
+
+[server]
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
